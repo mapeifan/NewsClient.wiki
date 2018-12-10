@@ -1,1 +1,1 @@
-**# Retrofit + Rxjava +Gson 写的新闻端小Demo. **
+**# Retrofit+Rxjava+Gson新闻端Demo. **
